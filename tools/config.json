@@ -1,0 +1,33 @@
+{
+ "n": 3250,
+ "name": "Shoemaking Project Planner",
+ "function": "plans how much leather sole pair a shoemaking project needs, with waste allowance and cost",
+ "palette": "#fb7185",
+ "layout": "split",
+ "port": 32500,
+ "defaults": [
+  12.0,
+  0.35,
+  9.0,
+  28.0
+ ],
+ "result": [
+  5.0,
+  140.0,
+  4.2,
+  36.0
+ ],
+ "inputs": [
+  "Pieces to make",
+  "Material per piece (yield units)",
+  "Waste allowance (%)",
+  "Price per unit of leather sole pair"
+ ],
+ "outputs": [
+  "pairs to buy",
+  "Material cost",
+  "Gross material (yield units)",
+  "Bench hours"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M15 78 #fb718535 78 48 55 62 48 L78 62 #fb718592 66 104 70 105 82 V90 H15Z\" fill=\"#fb7185\"/></svg>"
+}

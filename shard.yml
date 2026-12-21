@@ -1,0 +1,10 @@
+name: ara3250
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Shoemaking Project Planner — plans how much leather sole pair a shoemaking project needs, with waste allowance and cost (ARA 3250, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3250:
+    main: src/main.cr
